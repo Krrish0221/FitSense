@@ -114,7 +114,10 @@ export default function Home() {
 
       <nav className={`sidebar-nav ${!sidebarOpen ? 'closed' : ''}`}>
         <div style={{ marginBottom: '2.5rem', paddingLeft: '1rem', marginTop: '1rem' }}>
-          <h2 style={{ fontFamily: 'Orbitron', fontSize: '1.8rem', background: 'linear-gradient(to right, #f8fafc, #94a3b8)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', letterSpacing: '0.05em' }}>FitSense</h2>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+            <h2 style={{ fontFamily: 'Orbitron', fontSize: '1.8rem', background: 'linear-gradient(to right, #f8fafc, #94a3b8)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', letterSpacing: '0.05em' }}>FitSense</h2>
+            <span style={{ fontSize: '0.6rem', background: 'var(--accent-primary)', color: '#000', padding: '1px 4px', borderRadius: '4px', fontWeight: 'bold' }}>v2.0</span>
+          </div>
           <span style={{ fontSize: '0.7rem', color: 'var(--accent-primary)', letterSpacing: '0.15em', fontWeight: 800 }}>PRO EDITION</span>
         </div>
         <a href="#hero" className="nav-link"><div className="nav-indicator"></div> Home</a>
@@ -131,7 +134,21 @@ export default function Home() {
           <Microscope size={48} color="#a3e635" />
           <Binary size={48} color="#0ea5e9" style={{ opacity: 0.5 }} />
         </div>
-        <h1>FitSense <span style={{ fontWeight: 300, fontSize: '0.8em', opacity: 0.7 }}>v2.0</span></h1>
+        <h1 style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '1rem' }}>
+          FitSense 
+          <span style={{ 
+            fontSize: '1.2rem', 
+            background: 'var(--accent-primary)', 
+            WebkitTextFillColor: '#000',
+            WebkitBackgroundClip: 'padding-box',
+            color: '#000', 
+            padding: '2px 10px', 
+            borderRadius: '8px',
+            fontWeight: '900',
+            fontFamily: 'Orbitron',
+            boxShadow: '0 0 15px rgba(163, 230, 53, 0.4)'
+          }}>v2.0</span>
+        </h1>
         <p style={{ maxWidth: '600px', margin: '0 auto 3rem' }}>
           Gym Member Experience Classification System using K-Nearest Neighbors Algorithm.
         </p>
